@@ -2459,5 +2459,32 @@
     "resolution_source": "manual-photo-input",
     "confidence": 0.95,
     "resolved_at": "2026-11-12T17:39:15.165Z"
+  },
+  {
+    "linkedin_url": "https://www.linkedin.com/in/mansisiddhanti",
+    "slug": "mansisiddhanti",
+    "votes": {
+      "yes": 0,
+      "no": 1
+    },
+    "submissions": [
+      {
+        "user": "linkedin:CAOSO1oig0",
+        "display_name": "Anand Muglikar",
+        "display_image": "https://media.licdn.com/dms/image/v2/D4D03AQGK1eSBYhJktg/profile-displayphoto-scale_100_100/B4DaBy9sgcGYAc-/0/1788635172646?e=1796256000&v=beta&t=-am2cdPPjaYbgVeoxG_EqcnE3flRBfGN9CcOvHCyWC0",
+        "vote": "no",
+        "issue": 129,
+        "date": "2026-12-05",
+        "submitter_capacity": "CEO at StomatoBot",
+        "voted_capacity": "Intern at StomatoBot"
+      }
+    ],
+    "public_name": "Mansi Siddhanti",
+    "resolution_source": "client-preview",
+    "confidence": 0.95,
+    "resolved_at": "2026-12-05T17:37:31.236Z",
+    "original_photo_url": "https://media.licdn.com/dms/image/v2/D5603AQEfrlAIUHbaYg/profile-displayphoto-scale_200_200/B56Z4wPmhSIoAc-/0/1778925858152?e=2147483647&v=beta&t=gziYkwoUBAxF3uKoT-GXQDVomTqR4_4VmCGXBhZm_6A",
+    "profile_photo_url": "/mansisiddhanti.jpeg",
+    "photo_storage": "local"
   }
 ]
