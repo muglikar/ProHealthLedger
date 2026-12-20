@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-20T04:23:36.619Z",
+    "type": "NEXTAUTH_ERROR",
+    "code": "OAUTH_CALLBACK_ERROR",
+    "message": "State cookie was missing.",
+    "stack": "TypeError: State cookie was missing.\n    at Object.use (/var/task/.next/server/chunks/_05velh-._.js:10:47396)\n    at u (/var/task/.next/server/chunks/_05velh-._.js:10:49981)\n    at async Object.l (/var/task/.next/server/chunks/_05velh-._.js:10:54768)\n    at async g (/var/task/.next/server/chunks/_05velh-._.js:34:19757)\n    at async s (/var/task/.next/server/chunks/_05velh-._.js:34:44461)\n    at async e.length.t (/var/task/.next/server/chunks/_05velh-._.js:34:45904)\n    at async rB.do (/var/task/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.prod.js:5:20926)\n    at async rB.handle (/var/task/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.prod.js:5:25709)\n    at async l (/var/task/.next/server/chunks/[root-of-the-server]__0w2~n86._.js:1:8053)\n    at async rB.handleResponse (/var/task/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.prod.js:1:119077)",
+    "name": "OAuthCallbackError",
+    "provider": "linkedin",
+    "fullMetadata": "{}"
+  },
+  {
     "timestamp": "2026-12-19T11:31:04.487Z",
     "type": "NEXTAUTH_ERROR",
     "code": "OAUTH_CALLBACK_ERROR",
@@ -294,12 +304,6 @@
   {
     "activity": "daily_archival",
     "timestamp": "2026-11-08T06:29:49.216Z",
-    "status": "success",
-    "details": "Successfully archived profiles and platform pages to the Wayback Machine & Archive.is."
-  },
-  {
-    "activity": "daily_archival",
-    "timestamp": "2026-11-07T06:38:29.911Z",
     "status": "success",
     "details": "Successfully archived profiles and platform pages to the Wayback Machine & Archive.is."
   }
