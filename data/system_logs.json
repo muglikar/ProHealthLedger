@@ -1,6 +1,12 @@
 [
   {
     "activity": "daily_archival",
+    "timestamp": "2026-12-22T06:02:37.339Z",
+    "status": "success",
+    "details": "Successfully archived profiles and platform pages to the Wayback Machine & Archive.is."
+  },
+  {
+    "activity": "daily_archival",
     "timestamp": "2026-12-21T04:49:30.690Z",
     "status": "success",
     "details": "Successfully archived profiles and platform pages to the Wayback Machine & Archive.is."
@@ -324,11 +330,5 @@
     "timestamp": "2026-11-16T07:14:13.355Z",
     "status": "success",
     "details": "Successfully archived profiles and platform pages to the Wayback Machine & Archive.is."
-  },
-  {
-    "activity": "weekly_backup",
-    "timestamp": "2026-11-15T23:04:36.890Z",
-    "status": "success",
-    "details": "Successfully backed up data/ directory to Google Drive."
   }
 ]
