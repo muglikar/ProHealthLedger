@@ -1,6 +1,12 @@
 [
   {
     "activity": "daily_archival",
+    "timestamp": "2026-12-24T05:30:04.463Z",
+    "status": "success",
+    "details": "Successfully archived profiles and platform pages to the Wayback Machine & Archive.is."
+  },
+  {
+    "activity": "daily_archival",
     "timestamp": "2026-12-23T05:22:07.212Z",
     "status": "success",
     "details": "Successfully archived profiles and platform pages to the Wayback Machine & Archive.is."
@@ -322,12 +328,6 @@
   {
     "activity": "daily_archival",
     "timestamp": "2026-11-18T08:57:19.547Z",
-    "status": "success",
-    "details": "Successfully archived profiles and platform pages to the Wayback Machine & Archive.is."
-  },
-  {
-    "activity": "daily_archival",
-    "timestamp": "2026-11-17T08:55:34.588Z",
     "status": "success",
     "details": "Successfully archived profiles and platform pages to the Wayback Machine & Archive.is."
   }
