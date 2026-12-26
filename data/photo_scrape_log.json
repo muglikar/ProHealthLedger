@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-25T03:06:11.052Z",
+  "last_run": "2026-12-26T03:06:12.459Z",
   "attempts": {
     "abhijit-moharir-6291274": {
       "last_attempt": "2026-05-28",
@@ -22,8 +22,8 @@
       "failures": 0
     },
     "jeewanjyotiagarwal": {
-      "last_attempt": "2026-11-26",
-      "failures": 10
+      "last_attempt": "2026-12-26",
+      "failures": 11
     },
     "pankaj-chaudhari-65561b12": {
       "last_attempt": "2026-06-05",
